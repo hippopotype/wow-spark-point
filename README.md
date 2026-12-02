@@ -9,8 +9,8 @@
 </p>
 
 <p align="center">
-  <img alt="WoW Version" src="https://img.shields.io/badge/WoW-12.1.5%20%7C%20Forever-blue" />
-  <img alt="Version" src="https://img.shields.io/badge/version-1.7.0-green" />
+  <img alt="WoW Version" src="https://img.shields.io/badge/WoW-12.1.7%20%7C%20Forever-blue" />
+  <img alt="Version" src="https://img.shields.io/badge/version-1.7.1-green" />
   <img alt="License" src="https://img.shields.io/badge/license-GPL--3.0-blue" />
   <a href="https://www.curseforge.com/wow/addons/sparkpoint">
     <img alt="CurseForge" src="https://img.shields.io/badge/CurseForge-SparkPoint-orange" />
@@ -23,7 +23,7 @@
 
 **SparkPoint is a lightweight cursor HUD for World of Warcraft Retail and WoW Forever.** It wraps your cast bar around your mouse cursor as a ring, with latency, interrupt and empowered-cast feedback, and surrounds it with a GCD ring, a swing timer (main hand, off hand and ranged on WoW Forever), curved health, mana and class power bars, combo points, Holy Power, runes and other class resources, a spell icon with cooldown swipe, Blizzard's Assisted Highlight next spell, and your Cooldown Manager icons. Your eyes stay on the fight instead of your unit frames or action bars. No WeakAuras needed.
 
-Works on: Retail 12.1.5 · WoW Forever 1.60
+Works on: Retail 12.1.7 · WoW Forever 1.60
 
 It currently includes:
 
@@ -41,7 +41,11 @@ It currently includes:
 - HUD Scale and Frame Theme (Silver / Copper) settings
 - WoW: Forever support, including class resources and a swing timer in the ring slots
 
-## New In v1.7.0
+## New In v1.7.1
+
+- Added compatibility for WoW 12.1.7
+
+## Previously In v1.7.0
 
 - **New:** Class resources on WoW Forever: your Energy, Rage or Mana bar, plus Rogue and Druid combo points
 - **New:** Out of Range Tint for the Decorative Ring: the ring changes color when your target is out of range (Range Check tab)
@@ -314,7 +318,7 @@ Open the Blizzard Settings panel via `/sparkpoint`. SparkPoint provides sections
 
 ## Compatibility
 
-- Supported interface versions: `12.0.x`, `12.1.0` and `12.1.5` (Retail), `1.60.x` (World of Warcraft: Forever, beta)
+- Supported interface versions: `12.0.x`, `12.1.0`, `12.1.5` and `12.1.7` (Retail), `1.60.x` (World of Warcraft: Forever, beta)
 - No external libraries required
 
 ## License
