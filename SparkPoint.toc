@@ -1,4 +1,4 @@
-## Interface: 120000, 120001, 120005, 120007, 120100, 120105, 16001
+## Interface: 120000, 120001, 120005, 120007, 120100, 120105, 120107, 16001
 ## Title: SparkPoint
 ## Notes: Cursor-centered combat HUD with cast ring, bar slots, and resources.
 ## Author: Pink (EU-BurningLegion)
